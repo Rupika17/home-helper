@@ -1,0 +1,29 @@
+node_modules
+dist
+.env
+
+android/local.properties
+android/.gradle
+android/app/build
+android/build
+.DS_Store
+
+# iOS
+ios/App/Pods
+ios/App/build
+ios/DerivedData
+ios/App/App/public
+ios/App/App/capacitor.config.json
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.xcarchive
+
+# Android (generated)
+android/app/src/main/assets/public
+android/capacitor-cordova-android-plugins
+*.apk
+*.aab
+
+# Supabase
+supabase/
